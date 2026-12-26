@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# GTD data (not included in this repository) and generated results
+globalterrorismdb*
+terror_database_clean.csv
+/data/
+/output/
