@@ -25,13 +25,6 @@ These come from the notebook, which keeps 150,421 of the 181,691 records after c
 - **Trends partly reflect how the data was collected.** GTD's collection methods changed over the years, so a rise in recorded attacks is not only a rise in attacks.
 - **The data stops in 2017.**
 
-### Corrections to the report
-
-[pythonadv.pdf](pythonadv.pdf) contains a few statements that the notebook outputs do not support:
-
-- **Deadliest attack types:** only one bombing passes 4,000 casualties, not several. The highest counts are a hijacking (9,574, the September 11 attacks in New York) and an unarmed assault (5,513, Tokyo 1995), which the report describes as having few casualties.
-- **pandas and Dask:** the report says Dask was slower, while the saved notebook run shows it faster (0.02 s against 0.45 s). Neither settles it, because in the notebook only pandas has to read the file during the timing. `benchmark.py` times the same work for both.
-- **Standard deviation of people killed:** 10.03, not 10.33.
 
 ## Usage
 
